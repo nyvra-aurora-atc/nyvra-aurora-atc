@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm the CEO of Aurora Bay Airport ✈️
 
-<!--
-**nyvra-aurora-atc/nyvra-aurora-atc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I run **[Aurora Bay Airport](https://github.com/Aurora-Bay-Airpot)** and own **FlightZone ATC Console** — building AI-powered systems that modernize how airports and airspace actually work.
 
-Here are some ideas to get you started:
+Not the typical kind of aviation org. We write the software ourselves.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### What I'm working on
+
+- 🛫 AI systems for real-time aviation operations at Aurora Bay Airport
+- 🖥️ FlightZone ATC Console — rethinking air traffic tooling from scratch
+- Pushing intelligent automation deeper into aerospace infrastructure
+
+---
+
+### A bit about me
+
+Aviation and software shouldn't be separate worlds. I'm here to close that gap — leading an airport org that builds its own technology rather than waiting for the industry to catch up.
+
+---
+
+[![Aurora Bay Airport](https://img.shields.io/badge/Aurora_Bay_Airport-0a0a0a?style=flat-square&logo=github&logoColor=white)](https://github.com/Aurora-Bay-Airpot)
